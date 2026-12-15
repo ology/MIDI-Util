@@ -1,6 +1,8 @@
 Revision history for MIDI-Util
 
 {{$NEXT}}
+
+0.1400 2026-12-14 19:51:25
     - Fix Exporting - ugh. :\
     - `dura_size()` rounds correctly, now.
     - `set_time_signature()` now handles any power-of-two denominator and croaks on invalid input.
