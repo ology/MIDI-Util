@@ -17,7 +17,8 @@ use Exporter 'import';
 
 use constant TICKS => 96; # nb: used when a score is not given
 
-our @EXPORT = qw(
+our @EXPORT = ();
+our @EXPORT_OK = qw(
     midi_dump
     reverse_dump
     midi_format
