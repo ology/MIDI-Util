@@ -2,7 +2,7 @@ package MIDI::Util;
 
 # ABSTRACT: MIDI and music utilities
 
-our $VERSION = '0.1313';
+our $VERSION = '0.1400';
 
 use strict;
 use warnings;
